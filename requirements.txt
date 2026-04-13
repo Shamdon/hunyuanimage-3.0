@@ -2,7 +2,7 @@
 # Core dependencies
 einops>=0.8.0
 numpy==1.26.4
-pillow==11.3.0
+pillow==12.2.0
 diffusers>=0.32.0
 safetensors==0.4.5
 tokenizers>=0.21.0
